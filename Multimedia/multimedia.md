@@ -8,6 +8,7 @@
   - [HTTP-FLV](#http-flv)
   - [HLS](#hls)
   - [DASH](#dash)
+    - [CMAF](#cmaf)
   - [WebRTC](#webrtc)
   - [MSS](#mss)
   - [SRT](#srt)
@@ -15,6 +16,19 @@
   - [Web](#web)
 
 ## 封装
+
+| 容器格式 | 优缺点                                                                       |
+| -------- | ---------------------------------------------------------------------------- |
+| MPEG-4   | 通用；某些规范涉及专利授权                                                   |
+| fMP4     | 切片化的MP4(基于ISO BMFF)，现代自适应流媒体(如 MPEG-DASH、HLS)的主流封装格式 |
+| WEBM     | 对 VP9/AV1 的支持更原生，免专利； 支持较少                                   |
+| MKV      | 免专利，多音轨、高级字幕、附件字体支持最好；                                 |
+| AVI      | 兼容性考虑                                                                   |
+| MOV      | 苹果 Final Cut 专用格式                                                      |
+| TS       | 传输容错性强；文件较大                                                       |
+| FLV      | Adobe 播放格式；不支持自适应码率                                             |
+| OGG      | 压缩率高，完全免费                                                           |
+| WAV      | 无损音频                                                                     |
 
 ### FLV
 
@@ -83,18 +97,22 @@ Real Time Messaging Protocol
 
 ### HTTP-FLV
 
-即将音视频数据封装成 FLV，然后通过 HTTP 协议传输给客户端。
+即将音视频数据封装成 FLV，通过 HTTP 长连接传输，本质上是一个“无限大”的 FLV 文件。
 客户端像解析 FLV 格式一样去解析流，从而达到播放的目的
 
 和文件下载不同的是，流的长度可能不确定长度，因此一般是基于`Transfer-Encoding: Chunked`实现。
 和 HTTP-FLV 类似的，还有 HTTP-TS 或 HTTP-MP3。
-TS 主要应用于广播电视领域，MP3 主要应用于音频领域
 
 优点:
 
+- 延迟远低于其他流式方案(HLS/DASH)
 - 基于 HTTP，通常不会被防火墙拦截
 - 可以自行定义扩展协议内容
 - 基于 HTTP，支持转播、鉴权、CDN
+
+缺点:
+
+- 无法处理自适应码率(只能多流，然后服务端切换)
 
 ### HLS
 
@@ -111,9 +129,13 @@ TS 主要应用于广播电视领域，MP3 主要应用于音频领域
 
 ### DASH
 
-是 HLS 标准化后的协议，因此工作原理类似
+是 HLS 标准化后的协议，因此工作原理类似(`.mpd`索引)
 
 DASH 多用于 MPEG 格式，称为 MPEG-DASH
+
+#### CMAF
+
+标准化 fMP4，统一 HLS 的 TLS 和 DASH 的 MPEG
 
 ### [WebRTC](/network/WebRTC/README.md)
 

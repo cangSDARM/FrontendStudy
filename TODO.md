@@ -95,7 +95,6 @@ https://zh.javascript.info/bezier-curve
 Otel 监控
 字节前端监控实践 https://juejin.cn/post/7195496297150709821
 https://thenewstack.io/instrumenting-a-react-app-using-opentelemetry/
-https://github.com/sandy2008/react-otel-observability
 https://cloud.tencent.com/document/product/1463/106260
 
 https://daief.tech/post/electron-file-association/
@@ -133,11 +132,6 @@ https://blog.othree.net/log/2023/01/13/wbr-and-nobr/
 换行最小锯齿方法
 https://en.wikipedia.org/wiki/Knuth%E2%80%93Plass_line-breaking_algorithm
 https://news.ycombinator.com/item?id=1134342
-
-浏览器 DRM EME
-https://zhuanlan.zhihu.com/p/29845101
-https://www.cnblogs.com/Answer1215/p/18943596
-https://www.cnblogs.com/aeolian/p/18440309
 
 Long Range Text Communication
 https://meshtastic.org/
@@ -380,6 +374,8 @@ https://github.com/wangshusen/RecommenderSystem
 https://github.com/SethPDA/MDPro3
 
 https://socket.dev/blog/obfuscation-101-the-tricks-behind-malicious-code
+
+https://ianmiell.github.io/sw-job-title-family-tree/
 
 https://segmentfault.com/a/1190000043585191
 

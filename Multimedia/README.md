@@ -4,6 +4,7 @@
   - [TTS](./audio/tts.md)
 - [video](./video/README.md)
 - [multimedia](./multimedia.md)
+- [DRM](./DRM.md)
 
 多媒体标准流程：
 
