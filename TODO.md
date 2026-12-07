@@ -239,12 +239,6 @@ https://howtowhistle.org/zh
 
 https://qunabu.github.io/Gravity/#what-is-gravity
 
-t-Digest
-https://github.com/tdunning/t-digest
-https://blog.bcmeng.com/post/tdigest
-https://quant67.com/post/algorithms/32-t-digest/t-digest.html
-https://www.gresearch.com/news/approximate-percentiles-with-t-digests/
-
 https://blog.danieljanus.pl/2023/07/20/iterating-trees/
 
 https://betweentwobrackets.com/data-graphics-and-colour-vision/
@@ -270,8 +264,6 @@ book https://github.com/Lularible/storage-book/tree/master/chapters
 https://github.com/electroluxcode/onlyoffice-web-comp
 
 https://github.com/eatmoreduck/boss-zhipin-scraper
-
-https://www.joshwcomeau.com/css/anchor-positioning/
 
 https://www.patterns.dev/
 
@@ -353,8 +345,6 @@ https://roberthodgin.com/
 Generative art https://uegeek.com/181009-generative-art-creativity-01.html
 
 Generative Maze Algorithms https://www.jamisbuck.org/mazes/#
-
-https://marending.dev/notes/visual-testing/
 
 Graphic Theory book: https://vertex.degree/
 
@@ -482,8 +472,6 @@ Unity L procedure https://zhuanlan.zhihu.com/p/468185946
 
 https://github.com/w-okada/image-analyze-workers
 
-https://www.humanlayer.dev/blog/writing-a-good-claude-md
-
 https://github.com/paulirish/trace.cafe/blob/8852ecf43e8dfdbe42551deaf09201b0224a6c11/src/app.js#L19
 
 https://github.com/one-piece-official/ImageFlow/blob/master/src/transtions.js
@@ -509,7 +497,7 @@ https://www.writesoftwarewell.com/content-security-policy/
 
 controls the APIs provided by the browser https://pagure.io/JShelter/webextension/tree/main
 
-https://defensivecss.dev/tip/image-compressed/
+https://defensivecss.dev/tip/long-content/
 
 book https://github.com/AllenDowney/ThinkDSP
 
@@ -567,7 +555,8 @@ go concurrency https://github.com/sourcegraph/conc
 
 https://garden.bradwoods.io/notes/css/3d
 
-https://github.com/google/cdc-file-transfer
+Content Defined Hash, for file duplication
+https://github.com/google/cdc-file-transfer/blob/main/fastcdc/fastcdc.h
 
 https://shipthatcode.com/courses/build-redis
 
@@ -576,6 +565,8 @@ https://piccalil.li/blog/printing-the-web-making-webpages-look-good-on-paper/
 https://github.com/simeydotme/pokemon-cards-css
 
 https://www.mcmaster.com/
+
+https://therealpenaz91.itch.io/2dgd-f0th
 
 password and its md5 https://www.passwordrandom.com/most-popular-passwords
 
